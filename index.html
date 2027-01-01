@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casting Call 1 – Work on set. Get paid the same day.</title>
+<meta name="description" content="Casting Call 1 connects junior artists with verified casting and production companies in India. Free for artists, paid the same day after every shift.">
+<meta property="og:title" content="Casting Call 1 – Work on set. Get paid the same day.">
+<meta property="og:description" content="Free registration for junior artists. Verified casting companies. Money held safely before the shoot and sent the evening your shift ends.">
+<meta name="theme-color" content="#1E1D1B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Teko:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --slate: #1E1D1B;
+    --red: #B3261E;
+    --paper: #F7F5F0;
+    --white: #FFFFFF;
+    --rule: #CFC9BE;
+    --muted: #5E5A53;
+    --green: #1E7A46;
+    --display: 'Teko', 'Arial Narrow', sans-serif;
+    --body: 'Mukta', system-ui, sans-serif;
+    --wrap: 1120px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--slate); font: 400 18px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+  a { color: var(--red); }
+  :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: .95; margin: 0; letter-spacing: .005em; }
+  h1 { font-size: clamp(56px, 9vw, 112px); }
+  h2 { font-size: clamp(40px, 5.5vw, 64px); margin-bottom: 20px; }
+  h3 { font-size: 30px; line-height: 1; margin-bottom: 8px; }
+  p { margin: 0 0 14px; max-width: 62ch; }
+  .lede { font-size: 21px; color: #3B3834; max-width: 46ch; }
+
+  /* header */
+  header { background: var(--slate); color: var(--paper); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+  .mark { display: flex; align-items: center; gap: 10px; color: var(--paper); text-decoration: none; }
+  .mark svg { flex: none; }
+  .mark span { font: 600 30px/1 var(--display); padding-top: 4px; }
+  .langs { display: flex; gap: 4px; }
+  .langs button { font: 500 16px var(--body); background: transparent; color: #CFC9BE; border: 1px solid transparent; border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+  .langs button[aria-pressed="true"] { color: var(--paper); border-color: #5E5A53; }
+  .langs button:hover { color: var(--paper); }
+
+  /* hero */
+  .hero { padding: 64px 0 80px; border-bottom: 1px solid var(--rule); }
+  .hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+  .hero h1 { margin-bottom: 24px; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+  .btn { display: inline-block; font: 700 18px/1 var(--body); text-decoration: none; padding: 15px 22px 13px; border-radius: 6px; border: 2px solid var(--slate); color: var(--slate); }
+  .btn.primary { background: var(--red); border-color: var(--red); color: var(--white); }
+  .btn:hover { filter: brightness(.94); }
+  .free { margin-top: 18px; color: var(--green); font-weight: 500; }
+
+  /* call sheet */
+  .sheet { position: relative; background: var(--white); border: 1px solid var(--rule); padding: 26px 26px 30px; margin: 0 18px 26px 0; transform: rotate(-1.2deg); box-shadow: 0 1px 0 var(--rule), 0 18px 40px -24px rgba(30,29,27,.45); }
+  .sheet-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--slate); padding-bottom: 8px; margin-bottom: 4px; }
+  .sheet-top strong { font: 600 34px/1 var(--display); }
+  .sheet-top span { font-size: 15px; color: var(--muted); }
+  .sheet table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .sheet th { text-align: left; font-weight: 500; color: var(--muted); width: 42%; padding: 9px 8px 7px 0; vertical-align: top; }
+  .sheet td { padding: 9px 0 7px; font-weight: 500; }
+  .sheet tr + tr th, .sheet tr + tr td { border-top: 1px dashed var(--rule); }
+  .sheet .pay td { font: 600 30px/1 var(--display); padding-top: 12px; }
+  .stamp { position: absolute; right: -18px; bottom: -26px; transform: rotate(-11deg); background: rgba(255,255,255,.55); border: 3px solid var(--green); color: var(--green); border-radius: 8px; padding: 8px 14px 4px; text-align: center; font-family: var(--display); line-height: .9; opacity: .92; mix-blend-mode: multiply; }
+  .stamp b { display: block; font-size: 38px; font-weight: 600; }
+  .stamp small { display: block; font-size: 20px; font-weight: 500; }
+
+  /* sections */
+  section { padding: 80px 0; border-bottom: 1px solid var(--rule); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 2px solid var(--slate); }
+  .split > div { padding: 28px 32px 8px 0; }
+  .split > div + div { padding-left: 32px; border-left: 1px solid var(--rule); }
+  .who { font: 600 22px/1 var(--display); color: var(--red); margin-bottom: 6px; }
+  ul.plain { list-style: none; padding: 0; margin: 12px 0 20px; }
+  ul.plain li { padding: 10px 0 8px 28px; border-top: 1px solid var(--rule); position: relative; max-width: 52ch; }
+  ul.plain li::before { content: ''; position: absolute; left: 4px; top: 20px; width: 10px; height: 10px; border: 2px solid var(--red); border-radius: 50%; }
+
+  /* steps */
+  .steps { list-style: none; padding: 0; margin: 32px 0 0; display: grid; grid-template-columns: repeat(6, 1fr); counter-reset: step; border-top: 2px solid var(--slate); }
+  .steps li { counter-increment: step; padding: 16px 16px 0 0; position: relative; }
+  .steps li::before { content: counter(step); display: block; font: 600 56px/1 var(--display); color: var(--red); margin-bottom: 4px; }
+  .steps li strong { display: block; font-size: 18px; line-height: 1.3; margin-bottom: 4px; }
+  .steps li span { display: block; font-size: 15px; color: var(--muted); line-height: 1.45; }
+  .steps li + li { border-left: 1px solid var(--rule); padding-left: 16px; }
+
+  /* money */
+  .money { display: grid; grid-template-columns: 1fr 1fr 1.1fr; border-top: 2px solid var(--slate); }
+  .money > div { padding: 24px 28px 0 0; }
+  .money > div + div { padding-left: 28px; border-left: 1px solid var(--rule); }
+  .price { font: 600 64px/1 var(--display); margin: 6px 0 8px; }
+  .calc { width: 100%; border-collapse: collapse; font-size: 17px; margin-top: 10px; }
+  .calc td { padding: 8px 0 6px; border-top: 1px solid var(--rule); }
+  .calc td:last-child { text-align: right; font-weight: 500; white-space: nowrap; }
+  .calc tr.total td { border-top: 2px solid var(--slate); font-weight: 700; color: var(--green); }
+
+  /* safety */
+  .warning { background: var(--slate); color: var(--paper); padding: 32px 36px; border-left: 8px solid var(--red); margin-bottom: 40px; }
+  .warning h2 { color: var(--paper); margin-bottom: 10px; }
+  .warning p { color: #E4DFD6; margin: 0; font-size: 19px; }
+  .checks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; }
+  .checks div { border-top: 1px solid var(--rule); padding: 18px 0 10px; }
+
+  /* pilot */
+  .pilot .wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: start; }
+  .contact { border-top: 2px solid var(--slate); padding-top: 16px; }
+  .contact p { margin-bottom: 8px; }
+  .soon { display: inline-block; border: 2px dashed var(--muted); border-radius: 6px; padding: 10px 16px 8px; color: var(--muted); font-weight: 500; margin-top: 8px; }
+
+  footer { background: var(--slate); color: #CFC9BE; padding: 32px 0; font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--paper); }
+
+  [lang="mr"] h1, [lang="hi"] h1 { font-size: clamp(48px, 7.4vw, 92px); line-height: 1.05; }
+  [lang="mr"] h2, [lang="hi"] h2 { line-height: 1.1; }
+
+  @media (max-width: 900px) {
+    .hero .wrap, .pilot .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .sheet { transform: rotate(-.6deg); }
+    .split, .money { grid-template-columns: 1fr; }
+    .split > div, .money > div { padding: 24px 0 8px; }
+    .split > div + div, .money > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .steps li, .steps li + li { border-left: 0; padding: 16px 12px 12px 0; border-top: 1px solid var(--rule); }
+    .checks { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    body { font-size: 17px; }
+    section { padding: 56px 0; }
+    .hero { padding: 40px 0 56px; }
+    .warning { padding: 24px 22px; }
+    .stamp b { font-size: 30px; }
+    .stamp small { font-size: 17px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Casting Call 1 home">
+      <svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><rect x="1" y="11" width="32" height="18" rx="2" fill="#F7F5F0"/><path d="M2 3 L31 0 L32 7 L3 10 Z" fill="#B3261E"/><path d="M8 2.4 L12 9.5 M16 1.6 L20 8.7 M24 0.8 L28 7.9" stroke="#F7F5F0" stroke-width="2.4"/><text x="17" y="25" text-anchor="middle" font-family="Teko, sans-serif" font-size="15" font-weight="600" fill="#1E1D1B">1</text></svg>
+      <span>Casting Call 1</span>
+    </a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+      <button type="button" data-lang="hi" aria-pressed="false">हिंदी</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1 data-t="h1">Work on set. Get paid the same day.</h1>
+        <p class="lede" data-t="lede">Casting Call 1 connects junior artists with verified casting and production companies. The shoot is paid for before you arrive, and your money reaches you the evening your shift ends.</p>
+        <div class="actions">
+          <a class="btn primary" href="#artists" data-t="ctaArtist">I'm an artist</a>
+          <a class="btn" href="#companies" data-t="ctaCompany">I cast for films</a>
+        </div>
+        <p class="free" data-t="free">Registration is always free for artists. Never pay anyone for an "artist card".</p>
+      </div>
+
+      <figure class="sheet" aria-label="Example call sheet">
+        <div class="sheet-top"><strong data-t="sheetTitle">Call sheet</strong><span data-t="sheetDay">Day 1 of 2</span></div>
+        <table>
+          <tr><th data-t="sProject">Project</th><td data-t="sProjectV">Marathi feature film</td></tr>
+          <tr><th data-t="sRole">Role</th><td data-t="sRoleV">Wedding guests (20)</td></tr>
+          <tr><th data-t="sCall">Call time</th><td data-t="sCallV">8:00 am, Film City, Goregaon</td></tr>
+          <tr><th data-t="sEscrow">Fees</th><td data-t="sEscrowV">Paid into escrow before the shoot</td></tr>
+          <tr class="pay"><th data-t="sPay">Your pay</th><td>₹1,800</td></tr>
+        </table>
+        <div class="stamp" aria-hidden="true"><b data-t="stamp1">PAID</b><small data-t="stamp2">same evening</small></div>
+      </figure>
+    </div>
+  </div>
+
+  <section id="artists">
+    <div class="wrap">
+      <h2 data-t="whoTitle">Built for both sides of the set</h2>
+      <div class="split">
+        <div>
+          <div class="who" data-t="forArtists">For artists</div>
+          <ul class="plain">
+            <li data-t="a1">Register free with your phone number and get your own Artist Code and digital ID card.</li>
+            <li data-t="a2">Verify once with Aadhaar. Companies see that you are real; your Aadhaar number is never shown.</li>
+            <li data-t="a3">See jobs that match your age, looks, languages and city, and apply in one tap.</li>
+            <li data-t="a4">Your phone number goes to a company only after they book you and pay for the shoot.</li>
+            <li data-t="a5">Paid to your bank or UPI the same day each shift is approved, with a payslip.</li>
+          </ul>
+        </div>
+        <div id="companies">
+          <div class="who" data-t="forCompanies">For casting and production companies</div>
+          <ul class="plain">
+            <li data-t="c1">Post a requirement for a fixed ₹5,000 + GST and get a GST invoice straight away.</li>
+            <li data-t="c2">Every artist is identity-checked. Filter by age, height, languages, skills and city.</li>
+            <li data-t="c3">Shortlist, invite to audition and book from your phone or laptop.</li>
+            <li data-t="c4">Check artists in on set with a daily code, selfie and location, and approve shifts in one list.</li>
+            <li data-t="c5">No cash on set and no payroll work. We pay every artist for you.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2 data-t="howTitle">How a shoot day works</h2>
+      <ol class="steps">
+        <li><strong data-t="st1">Post</strong><span data-t="st1d">The company posts the role, dates, place and day rate.</span></li>
+        <li><strong data-t="st2">Apply</strong><span data-t="st2d">Matching artists see it and apply.</span></li>
+        <li><strong data-t="st3">Book</strong><span data-t="st3d">The company selects and books the artists it wants.</span></li>
+        <li><strong data-t="st4">Fund</strong><span data-t="st4d">Before the shoot, the day's fees go into escrow.</span></li>
+        <li><strong data-t="st5">Shoot</strong><span data-t="st5d">Artists check in and out on set.</span></li>
+        <li><strong data-t="st6">Get paid</strong><span data-t="st6d">The shift is approved and the artist is paid that day.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="money">
+    <div class="wrap">
+      <h2 data-t="moneyTitle">What it costs</h2>
+      <div class="money">
+        <div>
+          <div class="who" data-t="forArtists">For artists</div>
+          <div class="price">₹0</div>
+          <p data-t="mArtist">to register, apply and be booked. Casting Call 1 keeps 10% of your day's pay, only when you have been paid.</p>
+        </div>
+        <div>
+          <div class="who" data-t="forCompaniesShort">For companies</div>
+          <div class="price">₹5,000</div>
+          <p data-t="mCompany">+ 18% GST for each requirement you post, however many artists you book from it.</p>
+        </div>
+        <div>
+          <div class="who" data-t="example">Example: one day at ₹2,000</div>
+          <table class="calc">
+            <tr><td data-t="cDay">Day rate</td><td>₹2,000</td></tr>
+            <tr><td data-t="cFee">Casting Call 1 fee (10%)</td><td>− ₹200</td></tr>
+            <tr class="total"><td data-t="cYou">Paid to you the same day</td><td>₹1,800</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="warning">
+        <h2 data-t="warnTitle">No one may ask you for money</h2>
+        <p data-t="warnText">Not for registration, an "artist card", a portfolio or an advance. If anyone does, report the job in the app and we will remove them.</p>
+      </div>
+      <div class="checks">
+        <div><h3 data-t="k1">Real people only</h3><p data-t="k1d">Artists and guardians verify with Aadhaar. Companies are checked against their GST registration before they can post.</p></div>
+        <div><h3 data-t="k2">Money first</h3><p data-t="k2d">Companies pay each day's fees before the shoot, so there is always money to pay you.</p></div>
+        <div><h3 data-t="k3">Child artists</h3><p data-t="k3d">Children are registered only by a verified parent or guardian. Their photos never appear on public pages.</p></div>
+        <div><h3 data-t="k4">Your data, your choice</h3><p data-t="k4d">Download your data or delete your account at any time from Settings.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pilot" id="pilot">
+    <div class="wrap">
+      <div>
+        <h2 data-t="pilotTitle">Starting in Mumbai in 2027</h2>
+        <p data-t="pilotText">We are opening first with a small group of casting companies and artists in Mumbai, then the rest of Maharashtra.</p>
+        <span class="soon" data-t="soon">Android app coming soon</span>
+      </div>
+      <div class="contact" id="contact" hidden>
+        <h3 data-t="contactTitle">Join the pilot</h3>
+        <p data-t="contactText">Casting companies and artists who want to join early can reach us here:</p>
+        <p class="contact-email" hidden><a href="#"></a></p>
+        <p class="contact-wa" hidden><a href="#" rel="noopener"></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 Casting Call 1</span>
+    <span data-t="footer">Free for artists. Paid the same day, every shift.</span>
+  </div>
+</footer>
+
+<script>
+  // Fill these in to show the "Join the pilot" contact box.
+  const CONTACT = { email: '', whatsapp: '' }; // whatsapp: digits with country code, e.g. '919876543210'
+
+  const T = {
+    mr: {
+      h1: 'सेटवर काम करा. त्याच दिवशी पैसे मिळवा.',
+      lede: 'Casting Call 1 ज्युनियर आर्टिस्टना व्हेरिफाइड कास्टिंग आणि प्रोडक्शन कंपन्यांशी जोडते. तुम्ही पोहोचण्याआधीच शूटचे पैसे जमा असतात, आणि शिफ्ट संपल्याच्या संध्याकाळी तुमचे पैसे तुम्हाला मिळतात.',
+      ctaArtist: 'मी कलाकार आहे', ctaCompany: 'मी कास्टिंग करतो',
+      free: 'कलाकारांसाठी नोंदणी नेहमी मोफत. "आर्टिस्ट कार्ड"साठी कोणालाही पैसे देऊ नका.',
+      sheetTitle: 'कॉल शीट', sheetDay: '२ पैकी दिवस १',
+      sProject: 'प्रोजेक्ट', sProjectV: 'मराठी चित्रपट', sRole: 'भूमिका', sRoleV: 'लग्नातील पाहुणे (२०)',
+      sCall: 'कॉल टाइम', sCallV: 'सकाळी ८:००, फिल्म सिटी, गोरेगाव', sEscrow: 'फी', sEscrowV: 'शूटआधी एस्क्रोमध्ये जमा', sPay: 'तुमचे पैसे',
+      stamp1: 'पैसे मिळाले', stamp2: 'त्याच संध्याकाळी',
+      whoTitle: 'सेटच्या दोन्ही बाजूंसाठी', forArtists: 'कलाकारांसाठी', forCompanies: 'कास्टिंग आणि प्रोडक्शन कंपन्यांसाठी', forCompaniesShort: 'कंपन्यांसाठी',
+      a1: 'फोन नंबरने मोफत नोंदणी करा आणि तुमचा स्वतःचा आर्टिस्ट कोड व डिजिटल आयडी कार्ड मिळवा.',
+      a2: 'एकदा आधारने व्हेरिफाय करा. तुम्ही खरे आहात हे कंपन्यांना कळते; तुमचा आधार नंबर कधीच दाखवला जात नाही.',
+      a3: 'तुमचे वय, लूक, भाषा आणि शहराला जुळणारी कामे पाहा आणि एका टॅपमध्ये अर्ज करा.',
+      a4: 'कंपनीने बुक करून शूटचे पैसे भरल्यानंतरच तुमचा फोन नंबर त्यांना दिला जातो.',
+      a5: 'प्रत्येक शिफ्ट मंजूर झाल्याच्या दिवशीच बँक किंवा UPI वर पैसे, पे-स्लिपसह.',
+      c1: 'फक्त ₹५,००० + GST मध्ये रिक्वायरमेंट पोस्ट करा आणि लगेच GST इनव्हॉइस मिळवा.',
+      c2: 'प्रत्येक कलाकाराची ओळख तपासलेली. वय, उंची, भाषा, कौशल्य आणि शहरानुसार निवडा.',
+      c3: 'फोन किंवा लॅपटॉपवरून शॉर्टलिस्ट, ऑडिशनचे आमंत्रण आणि बुकिंग करा.',
+      c4: 'सेटवर रोजचा कोड, सेल्फी आणि लोकेशनने चेक-इन करा, आणि एकाच यादीत शिफ्ट मंजूर करा.',
+      c5: 'सेटवर रोख नाही, पगाराचे काम नाही. प्रत्येक कलाकाराला आम्ही तुमच्या वतीने पैसे देतो.',
+      howTitle: 'शूटचा दिवस कसा चालतो',
+      st1: 'पोस्ट', st1d: 'कंपनी भूमिका, तारखा, ठिकाण आणि रोजचा दर पोस्ट करते.',
+      st2: 'अर्ज', st2d: 'जुळणारे कलाकार ते पाहतात आणि अर्ज करतात.',
+      st3: 'बुकिंग', st3d: 'कंपनी हवे ते कलाकार निवडून बुक करते.',
+      st4: 'पैसे जमा', st4d: 'शूटआधी त्या दिवसाची फी एस्क्रोमध्ये जमा होते.',
+      st5: 'शूट', st5d: 'कलाकार सेटवर चेक-इन आणि चेक-आउट करतात.',
+      st6: 'पैसे मिळतात', st6d: 'शिफ्ट मंजूर होते आणि कलाकाराला त्याच दिवशी पैसे मिळतात.',
+      moneyTitle: 'खर्च किती',
+      mArtist: 'नोंदणी, अर्ज आणि बुकिंगसाठी. तुम्हाला पैसे मिळाल्यावरच Casting Call 1 तुमच्या रोजच्या पैशांपैकी १०% ठेवते.',
+      mCompany: '+ १८% GST प्रत्येक रिक्वायरमेंटसाठी, त्यातून कितीही कलाकार बुक केले तरी.',
+      example: 'उदाहरण: ₹२,००० चा एक दिवस', cDay: 'रोजचा दर', cFee: 'Casting Call 1 फी (१०%)', cYou: 'त्याच दिवशी तुम्हाला',
+      warnTitle: 'कोणीही तुमच्याकडे पैसे मागू शकत नाही',
+      warnText: 'नोंदणी, "आर्टिस्ट कार्ड", पोर्टफोलिओ किंवा ॲडव्हान्ससाठी नाही. कोणी मागितल्यास ॲपमध्ये त्या कामाची तक्रार करा, आम्ही त्यांना काढून टाकू.',
+      k1: 'फक्त खरे लोक', k1d: 'कलाकार आणि पालक आधारने व्हेरिफाय करतात. पोस्ट करण्याआधी कंपन्यांची GST नोंदणी तपासली जाते.',
+      k2: 'आधी पैसे', k2d: 'कंपन्या शूटआधी प्रत्येक दिवसाची फी भरतात, त्यामुळे तुम्हाला देण्यासाठी पैसे नेहमी तयार असतात.',
+      k3: 'बालकलाकार', k3d: 'मुलांची नोंदणी फक्त व्हेरिफाइड आई-वडील किंवा पालकच करू शकतात. त्यांचे फोटो सार्वजनिक पानांवर कधीच दिसत नाहीत.',
+      k4: 'तुमचा डेटा, तुमची निवड', k4d: 'सेटिंग्जमधून कधीही तुमचा डेटा डाउनलोड करा किंवा खाते हटवा.',
+      pilotTitle: '२०२७ मध्ये मुंबईपासून सुरुवात', pilotText: 'आम्ही आधी मुंबईतील काही कास्टिंग कंपन्या आणि कलाकारांसोबत सुरुवात करत आहोत, नंतर उर्वरित महाराष्ट्र.',
+      soon: 'Android ॲप लवकरच', contactTitle: 'पायलटमध्ये सामील व्हा', contactText: 'लवकर सामील होऊ इच्छिणाऱ्या कास्टिंग कंपन्या आणि कलाकार आमच्याशी इथे संपर्क करू शकतात:',
+      footer: 'कलाकारांसाठी मोफत. प्रत्येक शिफ्टचे पैसे त्याच दिवशी.'
+    },
+    hi: {
+      h1: 'सेट पर काम करें. उसी दिन पैसे पाएँ.',
+      lede: 'Casting Call 1 जूनियर आर्टिस्ट को वेरिफ़ाइड कास्टिंग और प्रोडक्शन कंपनियों से जोड़ता है. आपके पहुँचने से पहले ही शूट का पैसा जमा होता है, और शिफ़्ट ख़त्म होने की शाम आपके पैसे आप तक पहुँचते हैं.',
+      ctaArtist: 'मैं कलाकार हूँ', ctaCompany: 'मैं कास्टिंग करता हूँ',
+      free: 'कलाकारों के लिए रजिस्ट्रेशन हमेशा मुफ़्त. "आर्टिस्ट कार्ड" के लिए किसी को पैसे न दें.',
+      sheetTitle: 'कॉल शीट', sheetDay: '२ में से दिन १',
+      sProject: 'प्रोजेक्ट', sProjectV: 'मराठी फ़िल्म', sRole: 'रोल', sRoleV: 'शादी के मेहमान (२०)',
+      sCall: 'कॉल टाइम', sCallV: 'सुबह ८:००, फ़िल्म सिटी, गोरेगाँव', sEscrow: 'फ़ीस', sEscrowV: 'शूट से पहले एस्क्रो में जमा', sPay: 'आपके पैसे',
+      stamp1: 'भुगतान हुआ', stamp2: 'उसी शाम',
+      whoTitle: 'सेट के दोनों तरफ़ के लिए', forArtists: 'कलाकारों के लिए', forCompanies: 'कास्टिंग और प्रोडक्शन कंपनियों के लिए', forCompaniesShort: 'कंपनियों के लिए',
+      a1: 'फ़ोन नंबर से मुफ़्त रजिस्टर करें और अपना आर्टिस्ट कोड व डिजिटल आईडी कार्ड पाएँ.',
+      a2: 'एक बार आधार से वेरिफ़ाई करें. कंपनियों को पता चलता है कि आप असली हैं; आपका आधार नंबर कभी नहीं दिखाया जाता.',
+      a3: 'अपनी उम्र, लुक, भाषा और शहर से मेल खाते काम देखें और एक टैप में आवेदन करें.',
+      a4: 'कंपनी के बुक करने और शूट का पैसा भरने के बाद ही आपका फ़ोन नंबर उन्हें मिलता है.',
+      a5: 'हर शिफ़्ट मंज़ूर होने के दिन ही बैंक या UPI पर पैसे, पे-स्लिप के साथ.',
+      c1: 'सिर्फ़ ₹५,००० + GST में रिक्वायरमेंट पोस्ट करें और तुरंत GST इनवॉइस पाएँ.',
+      c2: 'हर कलाकार की पहचान जाँची हुई. उम्र, लंबाई, भाषा, हुनर और शहर से छाँटें.',
+      c3: 'फ़ोन या लैपटॉप से शॉर्टलिस्ट, ऑडिशन का बुलावा और बुकिंग करें.',
+      c4: 'सेट पर रोज़ के कोड, सेल्फ़ी और लोकेशन से चेक-इन करें, और एक ही सूची में शिफ़्ट मंज़ूर करें.',
+      c5: 'सेट पर नकद नहीं, पेरोल का काम नहीं. हर कलाकार को हम आपकी ओर से भुगतान करते हैं.',
+      howTitle: 'शूट का दिन कैसे चलता है',
+      st1: 'पोस्ट', st1d: 'कंपनी रोल, तारीख़ें, जगह और रोज़ का रेट पोस्ट करती है.',
+      st2: 'आवेदन', st2d: 'मेल खाते कलाकार इसे देखते हैं और आवेदन करते हैं.',
+      st3: 'बुकिंग', st3d: 'कंपनी अपने चुने कलाकारों को बुक करती है.',
+      st4: 'पैसा जमा', st4d: 'शूट से पहले उस दिन की फ़ीस एस्क्रो में जमा होती है.',
+      st5: 'शूट', st5d: 'कलाकार सेट पर चेक-इन और चेक-आउट करते हैं.',
+      st6: 'भुगतान', st6d: 'शिफ़्ट मंज़ूर होती है और कलाकार को उसी दिन पैसे मिलते हैं.',
+      moneyTitle: 'कितना ख़र्च',
+      mArtist: 'रजिस्ट्रेशन, आवेदन और बुकिंग के लिए. आपको भुगतान होने पर ही Casting Call 1 आपकी रोज़ की कमाई का १०% रखता है.',
+      mCompany: '+ १८% GST हर रिक्वायरमेंट के लिए, उससे कितने भी कलाकार बुक करें.',
+      example: 'उदाहरण: ₹२,००० का एक दिन', cDay: 'रोज़ का रेट', cFee: 'Casting Call 1 फ़ीस (१०%)', cYou: 'उसी दिन आपको',
+      warnTitle: 'कोई भी आपसे पैसे नहीं माँग सकता',
+      warnText: 'न रजिस्ट्रेशन, न "आर्टिस्ट कार्ड", न पोर्टफ़ोलियो, न एडवांस के लिए. अगर कोई माँगे, तो ऐप में उस काम की शिकायत करें, हम उन्हें हटा देंगे.',
+      k1: 'सिर्फ़ असली लोग', k1d: 'कलाकार और अभिभावक आधार से वेरिफ़ाई करते हैं. पोस्ट करने से पहले कंपनियों का GST रजिस्ट्रेशन जाँचा जाता है.',
+      k2: 'पहले पैसा', k2d: 'कंपनियाँ शूट से पहले हर दिन की फ़ीस भरती हैं, ताकि आपको देने के लिए पैसा हमेशा तैयार रहे.',
+      k3: 'बाल कलाकार', k3d: 'बच्चों का रजिस्ट्रेशन सिर्फ़ वेरिफ़ाइड माता-पिता या अभिभावक कर सकते हैं. उनकी फ़ोटो सार्वजनिक पेजों पर कभी नहीं दिखती.',
+      k4: 'आपका डेटा, आपकी मर्ज़ी', k4d: 'सेटिंग्स से कभी भी अपना डेटा डाउनलोड करें या खाता हटाएँ.',
+      pilotTitle: '२०२७ में मुंबई से शुरुआत', pilotText: 'हम पहले मुंबई की कुछ कास्टिंग कंपनियों और कलाकारों के साथ शुरुआत कर रहे हैं, फिर बाक़ी महाराष्ट्र.',
+      soon: 'Android ऐप जल्द आ रहा है', contactTitle: 'पायलट से जुड़ें', contactText: 'जल्दी जुड़ना चाहने वाली कास्टिंग कंपनियाँ और कलाकार हमसे यहाँ संपर्क कर सकते हैं:',
+      footer: 'कलाकारों के लिए मुफ़्त. हर शिफ़्ट का भुगतान उसी दिन.'
+    }
+  };
+
+  const nodes = [...document.querySelectorAll('[data-t]')];
+  const en = Object.fromEntries(nodes.map((n) => [n.dataset.t, n.textContent]));
+  const titles = {
+    en: document.title,
+    mr: 'Casting Call 1 – सेटवर काम करा. त्याच दिवशी पैसे मिळवा.',
+    hi: 'Casting Call 1 – सेट पर काम करें. उसी दिन पैसे पाएँ.'
+  };
+
+  function setLang(lang) {
+    const dict = lang === 'en' ? en : T[lang];
+    nodes.forEach((n) => { if (dict[n.dataset.t]) n.textContent = dict[n.dataset.t]; });
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    document.querySelectorAll('.langs button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    try { localStorage.setItem('cc1-lang', lang); } catch (e) {}
+  }
+  document.querySelectorAll('.langs button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  let saved = 'en';
+  try { saved = localStorage.getItem('cc1-lang') || 'en'; } catch (e) {}
+  if (saved !== 'en' && T[saved]) setLang(saved);
+
+  if (CONTACT.email || CONTACT.whatsapp) {
+    document.getElementById('contact').hidden = false;
+    if (CONTACT.email) {
+      const p = document.querySelector('.contact-email'); p.hidden = false;
+      const a = p.querySelector('a'); a.href = 'mailto:' + CONTACT.email; a.textContent = CONTACT.email;
+    }
+    if (CONTACT.whatsapp) {
+      const p = document.querySelector('.contact-wa'); p.hidden = false;
+      const a = p.querySelector('a'); a.href = 'https://wa.me/' + CONTACT.whatsapp; a.textContent = 'WhatsApp +' + CONTACT.whatsapp;
+    }
+  }
+</script>
+</body>
+</html>
